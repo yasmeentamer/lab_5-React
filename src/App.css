@@ -1,38 +1,128 @@
-.App {
-  text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Lato:wght@400;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+body {
+  font-family: 'Lato', sans-serif;
+  background: #1a1525;
+  color: #f0eaff;
   min-height: 100vh;
+  padding: 40px 16px;
+}
+
+.app {
+  max-width: 500px;
+  margin: 0 auto;
   display: flex;
   flex-direction: column;
+  gap: 12px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  color: #c9a8f0;
+  text-align: center;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+input {
+  width: 100%;
+  padding: 10px 14px;
+  background: #2a1f3d;
+  border: 1px solid #4a3a6d;
+  border-radius: 8px;
+  color: #f0eaff;
+  font-size: 15px;
+  font-family: 'Lato', sans-serif;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  border-color: #c9a8f0;
+}
+
+input::placeholder {
+  color: #7a6a9a;
+}
+
+p {
+  color: #c9a8f0;
+  font-size: 14px;
+}
+
+.stars-row {
+  display: flex;
+  flex-direction: row;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 6px;
 }
 
-.App-link {
-  color: #61dafb;
+.stars-row span {
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.1s;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.stars-row span:hover {
+  transform: scale(1.2);
+}
+
+button {
+  padding: 10px 20px;
+  background: #7c5cbf;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #9b7fe0;
+}
+
+.card {
+  background: #2a1f3d;
+  border: 1px solid #4a3a6d;
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 0.2s;
+}
+
+.card:hover {
+  border-color: #c9a8f0;
+}
+
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  color: #f0eaff;
+}
+
+.card button {
+  align-self: flex-end;
+  padding: 6px 14px;
+  background: none;
+  border: 1px solid #4a3a6d;
+  color: #9a8abf;
+  font-weight: 400;
+}
+
+.card button:hover {
+  border-color: #e05555;
+  color: #e05555;
+  background: none;
 }
